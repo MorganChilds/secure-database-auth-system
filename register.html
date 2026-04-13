@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<title>Register / CRUD</title>
+</head>
+<body>
+
+<h1>Users CRUD (READ/UPDATE by Email, DELETE by Username)</h1>
+
+<form action="register.php" method="POST">
+
+    <!-- user selects which CRUD operations they want -->
+    <label>Action:</label>
+    <select name="action" required>
+        <option value="create">create</option>
+        <option value="read">read</option>
+        <option value="update">update</option>
+        <option value="delete">delete</option>
+    </select>
+    <br><br>
+
+    Username: <input type="text" name="username" required><br><br>
+    Password: <input type="password" name="password" required><br><br>
+
+    Email: <input type="email" name="email"><br><br>
+    Company Name: <input type="text" name="company_name"><br><br>
+
+
+    <!-- only used for CREATE -->
+    Access Level:
+    <select name="access_level">
+        <option value="">(only needed on CREATE)</option>
+        <option value="admin">admin</option>
+        <option value="editor">editor</option>
+        <option value="viewer">viewer</option>
+    </select>
+    <br><br>
+
+    <input type="submit" value="Send">
+
+</form>
+
+</body>
+</html>
